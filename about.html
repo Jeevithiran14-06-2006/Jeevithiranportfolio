@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeevithiran P V - About</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="sticky-header">
+        <nav class="container">
+            <div class="logo">
+                <a href="index.html">Jeevithiran P V.</a>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle navigation" id="menu-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="about.html" data-page="about">About</a></li>
+                <li><a href="projects.html" data-page="projects">Projects</a></li>
+                <li><a href="Jeevithiran PV resume.html" data-page="resume">Resume</a></li>
+                <li><a href="contact.html" data-page="contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="about" class="container wide-text">
+        <h2>About Me</h2>
+        <p>I am a highly driven BSc. Computer Science student in my second year at Sri Ramakrishna College of Arts and Science. My core focus lies in Frontend Development and leveraging AI/ML for practical, real-time applications.</p>
+        <p>I have hands-on experience developing security-focused solutions, including advanced data-wiping utilities and vulnerability detection bots. I excel at bridging the gap between theoretical knowledge and practical technical execution, with a passion for clean code and responsive design.</p>
+        <p>I thrive in environments that demand problem-solving and teamwork, as demonstrated by my participation as a SIH 2024 Finalist and my recent AI/ML internship at Gateway Software Solutions.</p>
+    </main>
+    
+    <footer class="container">
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/jeevithiran-p-v-54a81a33b" target="_blank">LinkedIn</a>
+            <a href="https://github.com/Jeevithiran14-06-2006">GitHub</a> 
+        </div>
+        <p class="copyright">&copy; 2025 Jeevithiran P V. All rights reserved.</p>
+    </footer>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelector('.nav-links a[href="about.html"]').classList.add('active');
+            
+            const navLinks = document.getElementById('nav-links');
+            const menuToggle = document.getElementById('menu-toggle');
+            menuToggle.addEventListener('click', () => {
+                navLinks.classList.toggle('open');
+            });
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navLinks.classList.remove('open');
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>

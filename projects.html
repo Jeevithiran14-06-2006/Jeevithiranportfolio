@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeevithiran P V - Projects</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="sticky-header">
+        <nav class="container">
+            <div class="logo">
+                <a href="index.html">Jeevithiran P V.</a>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle navigation" id="menu-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="about.html" data-page="about">About</a></li>
+                <li><a href="projects.html" data-page="projects">Projects</a></li>
+                <li><a href="Jeevithiran PV resume.html" data-page="resume">Resume</a></li>
+                <li><a href="contact.html" data-page="contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="projects" class="container">
+        <h2>Featured Projects</h2>
+        <article class="project-item">
+            <a href="#">
+                <span class="tag">AI/Security | SIH Finalist</span>
+                <h3>Real-Time Vulnerability Detection and Mitigation Bot (SIH '24)</h3>
+                <p class="description">
+                    Developed as part of **Team InfoInvaders** for SIH 2024 (Grand Finalist) for NTRO. This bot continuously monitors IT/OT systems by **scraping OEM websites**, uses **AI/ML to prioritize threats**, and provides instant mitigation guidance, significantly enhancing cybersecurity efficiency and reducing downtime.
+                </p>
+            </a>
+        </article>
+        <article class="project-item">
+            <a href="#">
+                <span class="tag">Security | Current Work (SIH '25)</span>
+                <h3>Hybrid Secure Erase (HSE)</h3>
+                <p class="description">
+                    My current project for SIH 2025 (Internal Hackathon) focuses on advanced data wiping techniques, building upon my previous work to create a comprehensive and secure data erasure solution.
+                </p>
+            </a>
+        </article>
+        <article class="project-item">
+            <a href="#">
+                <span class="tag">Frontend | Utility</span>
+                <h3>SecureWipe-pro & data-erase-wizard</h3>
+                <p class="description">
+                    Two personal projects dedicated to secure data wiping. These showcase my skills in utility development, low-level system interaction, and creating reliable tools for permanent digital data destruction.
+                </p>
+            </a>
+        </article>
+        <article class="project-item">
+            <a href="#">
+                <span class="tag">Frontend | UI/UX</span>
+                <h3>memoryshutter (Photography Website)</h3>
+                <p class="description">
+                    A website related to photography, demonstrating strong Frontend Development and UI/UX skills. Focused on responsive design, modern aesthetics, and optimal image display.
+                </p>
+            </a>
+        </article>
+    </main>
+    
+    <footer class="container">
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/jeevithiran-p-v-54a81a33b" target="_blank">LinkedIn</a>
+            <a href="https://github.com/Jeevithiran14-06-2006">GitHub</a> 
+        </div>
+        <p class="copyright">&copy; 2025 Jeevithiran P V. All rights reserved.</p>
+    </footer>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelector('.nav-links a[href="projects.html"]').classList.add('active');
+            
+            const navLinks = document.getElementById('nav-links');
+            const menuToggle = document.getElementById('menu-toggle');
+            menuToggle.addEventListener('click', () => {
+                navLinks.classList.toggle('open');
+            });
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navLinks.classList.remove('open');
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>

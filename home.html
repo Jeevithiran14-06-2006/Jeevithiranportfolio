@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeevithiran P V - Portfolio | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const currentPath = window.location.pathname.split('/').pop() || 'index.html';
+            const links = document.querySelectorAll('.nav-links a');
+            links.forEach(link => {
+                if (link.getAttribute('href') === currentPath) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</head>
+<body>
+
+    <header class="sticky-header">
+        <nav class="container">
+            <div class="logo">
+                <a href="index.html">Jeevithiran P V.</a>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle navigation" id="menu-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="Jeevithiran PV resume.html">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero-section">
+            <h1>Hi, I'm Jeevithiran P V.</h1>
+            <p class="subtitle">
+                BSc. Computer Science Student, Frontend Developer, & AI/ML Enthusiast. Building secure, data-driven applications.
+            </p>
+        
+            <a href="Jeevithiran PV resume.html" class="cta-button">View Full Resume & Experience</a>
+
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/jeevithiran-p-v-54a81a33b" target="_blank">LinkedIn</a>
+                <a href="#">GitHub</a>
+            </div>
+            <p class="copyright">&copy; 2025 Jeevithiran P V. Built with HTML & CSS.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

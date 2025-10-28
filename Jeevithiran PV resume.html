@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeevithiran P V - Resume</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="sticky-header">
+        <nav class="container">
+            <div class="logo">
+                <a href="index.html">Jeevithiran P V.</a>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle navigation" id="menu-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="about.html" data-page="about">About</a></li>
+                <li><a href="projects.html" data-page="projects">Projects</a></li>
+                <li><a href="Jeevithiran PV resume.html" data-page="resume">Resume</a></li>
+                <li><a href="contact.html" data-page="contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="resume" class="container resume-layout">
+        <h2>Professional Resume</h2>
+        
+        <div class="resume-section-block">
+            <h3>Contact Information</h3>
+            <p><strong>Email:</strong> jeevijeevithiran@gmail.com</p>
+            <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/jeevithiran-p-v-54a81a33b" target="_blank">linkedin.com/in/jeevithiran-p-v-54a81a33b</a></p>
+        </div>
+
+        <div class="resume-section-block">
+            <h3>Professional Experience</h3>
+            
+            <article class="resume-item">
+                <h4>Smart India Hackathon | 2024</h4>
+                <p class="role">Real-Time Vulnerability Detection and Mitigation Bot</p>
+                <ul>
+                    <li>Developed an intelligent bot that continuously monitors IT/OT systems to detect and predict vulnerabilities by scraping OEM websites.</li>
+                    <li>Integrated $Al/ML$ models to prioritize threats based on severity and provide instant mitigation guidance.</li>
+                    <li>Automated alerts and proactive measures improved cybersecurity efficiency and reduced downtime. Designed for seamless integration with existing security workflows.</li>
+                </ul>
+            </article>
+
+            <article class="resume-item">
+                <h4>Artificial Intelligence & Machine Learning Internship</h4>
+                <p class="role">Gateway Software Solutions, Coimbatore | 2025</p>
+                <ul>
+                    <li>Developed a smart web-based system to monitor user emotions and generate warning alerts when negative emotions were detected.</li>
+                    <li>Built using Python Flask, HTML, CSS, JavaScript, and JSON with a simulated IoT ESP module for real-time alerts.</li>
+                    <li>Gained hands-on experience in full-stack development, Al logic implementation, and real-time data handling. Strengthened skills in problem-solving and teamwork.</li>
+                *
+            </article>
+        </div>
+
+        <div class="resume-section-block">
+            <h3>Education</h3>
+            <article class="resume-item">
+                <h4>Bachelor of Science in Computer Science</h4>
+                <p class="role">Sri Ramakrishna college of arts and science | 2024-2027</p>
+            </article>
+            <article class="resume-item">
+                <h4>Higher Secondary Education (11th and 12th Grade)</h4>
+                <p class="role">Government boys higher secondary school | 2022-2023</p>
+            </article>
+            <article class="resume-item">
+                <h4>10th Grade</h4>
+                <p class="role">Thiyagi N G Ramaswmy Mermorial Higher Secondary School | 2021-2022</p>
+            </article>
+        </div>
+        
+        <div class="resume-section-block">
+            <h3>Certifications & Competitions</h3>
+            <ul class="resume-item">
+                <li>SIH '24 Grand Finalist 2024: Real-Time Vulnerability Detection and Mitigation Bot</li>
+                <li>Internal Hackathon 2025: Hybrid Secure Erase (HSE)</li>
+                <li>Department Competition 2024: Helmet detection by traffic cam</li>
+                <li>HIBOT 2024: Debugging</li>
+            </ul>
+        </div>
+    </main>
+    
+    <footer class="container">
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/jeevithiran-p-v-54a81a33b" target="_blank">LinkedIn</a>
+            <a href="https://github.com/Jeevithiran14-06-2006">GitHub</a> 
+        </div>
+        <p class="copyright">&copy; 2025 Jeevithiran P V. All rights reserved.</p>
+    </footer>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelector('.nav-links a[href="Jeevithiran PV resume.html"]').classList.add('active');
+            const navLinks = document.getElementById('nav-links');
+            const menuToggle = document.getElementById('menu-toggle');
+            menuToggle.addEventListener('click', () => {
+                navLinks.classList.toggle('open');
+            });
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navLinks.classList.remove('open');
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
